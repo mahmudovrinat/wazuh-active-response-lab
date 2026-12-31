@@ -50,4 +50,4 @@ The Wazuh Dashboard shows the `data.command` field for the response. The SIEM re
 
 ---
 
-English translation of [n4zr1n’s original lab](https://github.com/n4zr1n/wazuh-active-response-lab). Screenshots are from the original repository.
+
